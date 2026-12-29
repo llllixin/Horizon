@@ -18,7 +18,7 @@
     category: "all",
     query: "",
     searchAllIssues: false,
-    minScore: 7.0,
+    minScore: 6.0,
     expandAll: false,
     bookmarks: loadBookmarks()
   };
@@ -490,9 +490,9 @@
       e.preventDefault();
       state.category = "all";
       state.query = "";
-      state.minScore = 7.0;
+      state.minScore = 6.0;
       el.searchInput.value = "";
-      el.minScoreRange.value = "7.0";
+      el.minScoreRange.value = "6.0";
       if (state.archive.issues[0]) state.currentDate = state.archive.issues[0].date;
       renderAll();
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -563,9 +563,9 @@
       if (e.target.id === "resetFiltersBtn") {
         state.category = "all";
         state.query = "";
-        state.minScore = 6.0;
+        state.minScore = 5.0;
         el.searchInput.value = "";
-        el.minScoreRange.value = "6.0";
+        el.minScoreRange.value = "5.0";
         renderAll();
       }
     });

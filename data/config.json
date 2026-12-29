@@ -20,6 +20,78 @@
   "sources": {
     "rss": [
       {
+        "name": "宝玉的分享（X 爆款翻译与 Agent 实战）",
+        "url": "https://baoyu.io/feed.xml",
+        "enabled": true,
+        "category": "agent-methodology",
+        "profile": [
+          "agent-methodology",
+          "ai-giants"
+        ]
+      },
+      {
+        "name": "量子位（中文 AI 动态与产业案例）",
+        "url": "https://www.qbitai.com/feed",
+        "enabled": true,
+        "category": "industrial-ai",
+        "profile": [
+          "ai-giants",
+          "industrial-ai",
+          "agent-methodology"
+        ]
+      },
+      {
+        "name": "Ben's Bites（每日 AI 工具与 X 热门）",
+        "url": "https://www.bensbites.com/feed",
+        "enabled": true,
+        "category": "agent-methodology",
+        "profile": [
+          "agent-methodology",
+          "ai-giants"
+        ]
+      },
+      {
+        "name": "The Rundown AI（通俗 AI 每日快报）",
+        "url": "https://www.therundown.ai/feed",
+        "enabled": true,
+        "category": "ai-giants",
+        "profile": [
+          "ai-giants",
+          "agent-methodology",
+          "industrial-ai"
+        ]
+      },
+      {
+        "name": "One Useful Thing（Ethan Mollick 通俗 AI 指南）",
+        "url": "https://www.oneusefulthing.org/feed",
+        "enabled": true,
+        "category": "agent-methodology",
+        "profile": [
+          "agent-methodology",
+          "industrial-ai"
+        ]
+      },
+      {
+        "name": "Simon Willison Weblog（一线 AI 工具实测）",
+        "url": "https://simonwillison.net/atom/everything/",
+        "enabled": true,
+        "category": "agent-methodology",
+        "profile": [
+          "agent-methodology",
+          "ai-giants"
+        ]
+      },
+      {
+        "name": "Latent Space（AI 圈热门话题与播客精华）",
+        "url": "https://latent.space/feed",
+        "enabled": true,
+        "category": "agent-methodology",
+        "profile": [
+          "agent-methodology",
+          "ai-giants"
+        ]
+      },
+      {
         "name": "OpenAI News",
         "url": "https://openai.com/news/rss.xml",
         "enabled": true,
@@ -29,6 +101,13 @@
       {
         "name": "Google DeepMind Blog",
         "url": "https://deepmind.google/blog/rss.xml",
+        "enabled": true,
+        "category": "ai-giants",
+        "profile": "ai-giants"
+      },
+      {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/technology/ai/rss/",
         "enabled": true,
         "category": "ai-giants",
         "profile": "ai-giants"
@@ -44,65 +123,7 @@
         ]
       },
       {
-        "name": "Google AI Blog",
-        "url": "https://blog.google/technology/ai/rss/",
-        "enabled": true,
-        "category": "ai-giants",
-        "profile": "ai-giants"
-      },
-      {
-        "name": "Simon Willison Weblog",
-        "url": "https://simonwillison.net/atom/everything/",
-        "enabled": true,
-        "category": "agent-methodology",
-        "profile": [
-          "agent-methodology",
-          "ai-giants"
-        ]
-      },
-      {
-        "name": "Latent Space",
-        "url": "https://www.latent.space/feed",
-        "enabled": true,
-        "category": "agent-methodology",
-        "profile": "agent-methodology"
-      },
-      {
-        "name": "Interconnects (Nathan Lambert)",
-        "url": "https://www.interconnects.ai/feed",
-        "enabled": true,
-        "category": "ai-giants",
-        "profile": [
-          "ai-giants",
-          "agent-methodology"
-        ]
-      },
-      {
-        "name": "Hamel Husain Blog",
-        "url": "https://hamel.dev/index.xml",
-        "enabled": true,
-        "category": "agent-methodology",
-        "profile": "agent-methodology"
-      },
-      {
-        "name": "Eugene Yan",
-        "url": "https://eugeneyan.com/rss/",
-        "enabled": true,
-        "category": "agent-methodology",
-        "profile": [
-          "agent-methodology",
-          "industrial-ai"
-        ]
-      },
-      {
-        "name": "Lil'Log (Lilian Weng)",
-        "url": "https://lilianweng.github.io/index.xml",
-        "enabled": true,
-        "category": "agent-methodology",
-        "profile": "agent-methodology"
-      },
-      {
-        "name": "MIT Technology Review AI",
+        "name": "MIT Technology Review AI（行业与产业观察）",
         "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
         "enabled": true,
         "category": "industrial-ai",
@@ -110,38 +131,51 @@
           "industrial-ai",
           "ai-giants"
         ]
-      },
-      {
-        "name": "NVIDIA Technical Blog",
-        "url": "https://developer.nvidia.com/blog/feed/",
-        "enabled": true,
-        "category": "industrial-ai",
-        "profile": [
-          "industrial-ai",
-          "ai-giants"
-        ]
-      },
-      {
-        "name": "AWS Machine Learning Blog",
-        "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
-        "enabled": true,
-        "category": "industrial-ai",
-        "profile": [
-          "industrial-ai",
-          "agent-methodology"
-        ]
       }
     ],
+    "twitter": {
+      "enabled": true,
+      "users": [
+        "dotey",
+        "op7418",
+        "oran_ge",
+        "vista8",
+        "xiaohu",
+        "karpathy",
+        "emollick",
+        "simonw",
+        "bcherny",
+        "alexalbert__",
+        "rowancheung",
+        "levelsio",
+        "mattshumer_",
+        "mckaywrigley",
+        "swyx",
+        "hwchase17",
+        "dexhorthy",
+        "amasad",
+        "lennysan",
+        "OpenAI",
+        "AnthropicAI",
+        "GoogleDeepMind",
+        "deepseek_ai"
+      ],
+      "keywords": [
+        "AI agent workflow OR tips min_faves:200",
+        "Claude Code OR Cursor OR coding agent min_faves:200",
+        "OpenAI OR Anthropic OR Gemini OR DeepSeek min_faves:500",
+        "AI Agent OR 提示词 OR 工作流 min_faves:50"
+      ],
+      "fetch_limit": 25,
+      "category": "agent-methodology",
+      "fetch_reply_text": false,
+      "apify_token_env": "APIFY_TOKEN"
+    },
     "hackernews": {
       "enabled": true,
-      "fetch_top_stories": 40,
-      "min_score": 120,
-      "category": "agent-methodology",
-      "profile": [
-        "ai-giants",
-        "agent-methodology",
-        "industrial-ai"
-      ]
+      "fetch_top_stories": 60,
+      "min_score": 60,
+      "category": "agent-methodology"
     },
     "github": [
       {
@@ -173,28 +207,36 @@
           "agent-methodology",
           "industrial-ai"
         ]
-      },
-      {
-        "type": "repo_releases",
-        "owner": "langchain-ai",
-        "repo": "langgraph",
-        "enabled": true,
-        "category": "agent-methodology",
-        "profile": "agent-methodology"
-      },
-      {
-        "type": "repo_releases",
-        "owner": "vllm-project",
-        "repo": "vllm",
-        "enabled": true,
-        "category": "industrial-ai",
-        "profile": "industrial-ai"
       }
     ],
     "reddit": {
       "enabled": true,
       "fetch_comments": 5,
       "subreddits": [
+        {
+          "subreddit": "ClaudeAI",
+          "enabled": true,
+          "category": "agent-methodology",
+          "profile": [
+            "agent-methodology",
+            "ai-giants"
+          ]
+        },
+        {
+          "subreddit": "ChatGPT",
+          "enabled": true,
+          "category": "ai-giants",
+          "profile": [
+            "ai-giants",
+            "agent-methodology"
+          ]
+        },
+        {
+          "subreddit": "AI_Agents",
+          "enabled": true,
+          "category": "agent-methodology",
+          "profile": "agent-methodology"
+        },
         {
           "subreddit": "LocalLLaMA",
           "enabled": true,
@@ -205,45 +247,15 @@
           ]
         },
         {
-          "subreddit": "AI_Agents",
+          "subreddit": "singularity",
           "enabled": true,
-          "category": "agent-methodology",
-          "profile": "agent-methodology"
-        },
-        {
-          "subreddit": "MachineLearning",
-          "enabled": true,
-          "category": "ai-giants",
+          "category": "industrial-ai",
           "profile": [
             "ai-giants",
-            "agent-methodology"
+            "industrial-ai"
           ]
         }
       ]
-    },
-    "twitter": {
-      "enabled": false,
-      "users": [
-        "karpathy",
-        "simonw",
-        "bcherny",
-        "alexalbert__",
-        "hwchase17",
-        "swyx",
-        "dexhorthy",
-        "emollick",
-        "AnthropicAI",
-        "OpenAIDevs",
-        "GoogleDeepMind"
-      ],
-      "keywords": [
-        "context engineering agent",
-        "agent harness",
-        "coding agent workflow",
-        "agent evals production",
-        "MCP enterprise"
-      ],
-      "fetch_limit": 20
     }
   },
   "processing": {
@@ -251,39 +263,39 @@
     "default_profile": "agent-methodology",
     "profile_settings": {
       "ai-giants": {
-        "threshold": 7.5,
+        "threshold": 6.2,
         "topic_dedup": true
       },
       "agent-methodology": {
-        "threshold": 7.0,
+        "threshold": 6.0,
         "topic_dedup": true
       },
       "industrial-ai": {
-        "threshold": 7.0,
+        "threshold": 6.0,
         "topic_dedup": true
       }
     }
   },
   "digest": {
-    "max_items": 15,
+    "max_items": 25,
     "category_groups": {
       "ai-giants": {
         "name": "AI 巨头与核心模型",
-        "limit": 15,
+        "limit": 25,
         "categories": [
           "ai-giants"
         ]
       },
       "agent-methodology": {
-        "name": "Agent 方法论与工程实战",
-        "limit": 15,
+        "name": "Agent 方法论与 X 高赞实战",
+        "limit": 25,
         "categories": [
           "agent-methodology"
         ]
       },
       "industrial-ai": {
         "name": "工业与企业 AI 落地",
-        "limit": 15,
+        "limit": 25,
         "categories": [
           "industrial-ai"
         ]
