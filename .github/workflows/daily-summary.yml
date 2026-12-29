@@ -10,6 +10,10 @@ on:
         description: "抓取过去多少小时的内容（默认 24）"
         required: false
         default: "24"
+      archive_only:
+        description: "仅重新发布已有早报，不抓取内容或调用模型"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -59,6 +63,7 @@ jobs:
           fi
 
       - name: Run Horizon pipeline with DeepSeek
+        if: ${{ !inputs.archive_only }}
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -71,7 +76,15 @@ jobs:
           uv run horizon --config data/config.json --hours "$HOURS"
 
       - name: Build static magazine reader data
-        run: python3 scripts/build_magazine_site.py --publish
+        env:
+          ARCHIVE_ONLY: ${{ inputs.archive_only }}
+        run: |
+          if [[ "$ARCHIVE_ONLY" == "true" ]]; then
+            test -n "$(find docs/issues -name 'horizon-*-zh.md' -print -quit)"
+            python3 scripts/build_magazine_site.py
+          else
+            python3 scripts/build_magazine_site.py --publish
+          fi
 
       - name: Commit updated archive to repository
         run: |

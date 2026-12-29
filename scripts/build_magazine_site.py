@@ -110,7 +110,7 @@ def detect_category(text: str, explicit_hint: str = "") -> str:
 
 
 def plain_text(text: str) -> str:
-    return html.unescape(re.sub(r"\\([^\w\s])", r"\1", text))
+    return html.unescape(re.sub(r"\\([^\w\s]|_)", r"\1", text))
 
 
 def clean_heading(raw: str) -> str:

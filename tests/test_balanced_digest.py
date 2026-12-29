@@ -347,9 +347,12 @@ def test_publisher_completes_profile_order_without_changing_config() -> None:
     assert orchestrator.publisher.summarizer.profile_order == [
         "tech-news",
         "tech-blog",
+        "agent-methodology",
         "ai-creator",
+        "ai-giants",
         "finance-news",
         "flightsim-news",
+        "industrial-ai",
         "science-news",
     ]
 
