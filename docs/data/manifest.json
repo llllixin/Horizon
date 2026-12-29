@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 13:59 CST",
+  "generated_at": "2026-12-29 14:03 CST",
   "issues": [
     {
       "date": "2026-12-29",
@@ -11,7 +11,7 @@
           "title": "Anthropic 移除 Claude Desktop 中的欺诈防护测试",
           "category": "ai-giants",
           "score": 8.2,
-          "source": "matthieu\\_bl",
+          "source": "matthieu_bl",
           "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
           "summary": "Anthropic 发布官方说明，称已移除 Claude Desktop 中一项欺诈防护测试。该测试于 12 月 15 日至 27 日运行，覆盖不足 10% 的 Free、Pro、Max 与 Ultra 账户，官方表示将删除测试期间收集的数据。官方披露的采集项因设备而异，包括机器 ID、硬件序列号及安全芯片（TPM）公钥，并称这些标识在发送前已在本机哈希处理。该说明未给出测试的完整采集范围，也未说明受影响账户的判定方式。",
           "sections": [
