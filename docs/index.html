@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horizon 晨读 — AI 巨头 · Agent 方法论 · 工业落地</title>
+  <meta name="description" content="个人 AI 情报早报：聚焦 AI 巨头动态、一线 Agent 工程方法论与工业企业真实落地案例。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="brand">
+        <a href="#" class="brand-mark" id="brandReset" title="回到最新一期">
+          <span class="brand-title">Horizon 晨读</span>
+          <span class="brand-subtitle">个人 AI 情报内参</span>
+        </a>
+      </div>
+
+      <div class="masthead-meta">
+        <span class="issue-stamp" id="issueStamp">第 — 期</span>
+        <span class="issue-stats" id="issueStats">加载中…</span>
+      </div>
+
+      <div class="masthead-actions">
+        <label class="search-box" aria-label="检索日报内容">
+          <svg class="icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <input type="search" id="searchInput" placeholder="搜索关键词（按 / 聚焦）" autocomplete="off">
+          <button type="button" class="search-scope-btn" id="searchScopeBtn" title="切换仅搜本期 / 搜索全部往期">本期</button>
+        </label>
+
+        <button type="button" class="icon-btn" id="expandAllBtn" title="展开或折叠全部深度拆解">
+          <span id="expandAllLabel">展开全部</span>
+        </button>
+
+        <button type="button" class="icon-btn theme-btn" id="themeToggle" title="切换浅色/深色模式 (快捷键 d)" aria-label="切换深色模式">
+          <svg class="icon icon-sun" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="10" cy="10" r="3.5" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M10 2.5V4.2M10 15.8V17.5M2.5 10H4.2M15.8 10H17.5M4.7 4.7L5.9 5.9M14.1 14.1L15.3 15.3M15.3 4.7L14.1 5.9M5.9 14.1L4.7 15.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M15.5 12.6A6.5 6.5 0 0 1 7.4 4.5a6.5 6.5 0 1 0 8.1 8.1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="edition-bar" aria-label="版块与期号筛选">
+    <div class="container edition-bar-inner">
+      <div class="category-tabs" id="categoryTabs" role="tablist">
+        <button type="button" class="tab-btn active" data-category="all" role="tab" aria-selected="true">
+          全部 <span class="tab-count" id="count-all">0</span>
+        </button>
+        <button type="button" class="tab-btn" data-category="ai-giants" role="tab" aria-selected="false">
+          <span class="cat-dot cat-ai-giants"></span>AI 巨头 <span class="tab-count" id="count-ai-giants">0</span>
+        </button>
+        <button type="button" class="tab-btn" data-category="agent-methodology" role="tab" aria-selected="false">
+          <span class="cat-dot cat-agent-methodology"></span>Agent 方法论 <span class="tab-count" id="count-agent-methodology">0</span>
+        </button>
+        <button type="button" class="tab-btn" data-category="industrial-ai" role="tab" aria-selected="false">
+          <span class="cat-dot cat-industrial-ai"></span>工业与企业 AI <span class="tab-count" id="count-industrial-ai">0</span>
+        </button>
+        <button type="button" class="tab-btn" data-category="bookmarks" role="tab" aria-selected="false">
+          已收藏 <span class="tab-count" id="count-bookmarks">0</span>
+        </button>
+      </div>
+
+      <div class="issue-picker-wrap">
+        <label for="issueSelect" class="sr-only">选择往期日期</label>
+        <select id="issueSelect" class="issue-select"></select>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container page-main">
+    <section class="lead-spotlight" id="leadSpotlight" aria-label="本期头条"></section>
+
+    <div class="editorial-grid">
+      <section class="reading-stream" id="readingStream" aria-label="精选条目列表"></section>
+
+      <aside class="side-rail" aria-label="导览与归档">
+        <div class="rail-block">
+          <div class="rail-head">
+            <h2 class="rail-title">本期速览</h2>
+            <span class="rail-hint" id="tocCount"></span>
+          </div>
+          <ol class="toc-list" id="tocList"></ol>
+        </div>
+
+        <div class="rail-block">
+          <div class="rail-head">
+            <h2 class="rail-title">评分门槛</h2>
+            <span class="score-readout" id="minScoreValue">≥ 7.0</span>
+          </div>
+          <input type="range" id="minScoreRange" class="score-slider" min="6.0" max="9.0" step="0.5" value="7.0">
+          <div class="slider-ticks">
+            <span>6.0</span>
+            <span>7.0</span>
+            <span>8.0</span>
+            <span>9.0</span>
+          </div>
+        </div>
+
+        <div class="rail-block">
+          <div class="rail-head">
+            <h2 class="rail-title">往期归档</h2>
+            <span class="rail-hint" id="archiveCount"></span>
+          </div>
+          <ul class="archive-list" id="archiveList"></ul>
+        </div>
+
+        <div class="rail-block rail-note">
+          <p class="rail-note-text">
+            由 <strong>Horizon + DeepSeek</strong> 每日自动筛选去噪生成。按 <code>/</code> 跨期检索，按 <code>d</code> 切换深浅纸张。
+          </p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Horizon 晨读 · 少噪音，高信号</span>
+      <span id="footerBuildInfo">静态归档阅读器</span>
+    </div>
+  </footer>
+
+  <script src="./data/issues-bundle.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

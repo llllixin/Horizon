@@ -1,0 +1,35 @@
+{
+  "id": "agent-methodology",
+  "name": "Agent 方法论与工程实战",
+  "display_names": {
+    "zh": "Agent 方法论与工程实战"
+  },
+  "match": "match.md",
+  "analysis": "analysis.md",
+  "enrichment": {
+    "prompt": "enrichment.md",
+    "blocks": [
+      {
+        "id": "summary",
+        "type": "section",
+        "tools": [],
+        "optional": false,
+        "primary": true
+      },
+      {
+        "id": "pattern",
+        "type": "section",
+        "tools": [],
+        "optional": false,
+        "primary": false
+      },
+      {
+        "id": "caveats",
+        "type": "section",
+        "tools": [],
+        "optional": true,
+        "primary": false
+      }
+    ]
+  }
+}
